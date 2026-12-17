@@ -16,5 +16,5 @@
 (define binary-keep-files '("libSkiaSharp.so" "libHarfBuzzSharp.so" "skia-fonts-1.conf.in" "manifest.json" "licenses" "README.md"))
 (define binary-lib-keep-files '("libSkiaSharp.so" "libHarfBuzzSharp.so" "skia-fonts-1.conf.in" "manifest.json" "licenses" "README.md"))
 (define distribution-preference 'binary)
-; Redistribution review: PENDING: LOCAL EXPERIMENT ONLY.
+; Redistribution review: approved.
 ; The component/license expression is taken from the reviewed input inventory.

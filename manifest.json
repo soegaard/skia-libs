@@ -18,11 +18,11 @@
     }
   },
   "generation": 1,
-  "local_experiment": true,
-  "lock_sha256": "dad4931936b4097b9a62ba809cabb9e76391c9abe5023509fdf2d9f76480dc69",
+  "local_experiment": false,
+  "lock_sha256": "0f9ffe8dee766613025fe77da250177d095aac65f35a65e23130abace2930301",
   "package": "skia-native-aarch64-linux-1",
   "package_version": "1.0",
-  "redistribution_review": "pending",
+  "redistribution_review": "approved",
   "schema": 1,
   "support_configuration": {
     "filename": "skia-fonts-1.conf.in",
