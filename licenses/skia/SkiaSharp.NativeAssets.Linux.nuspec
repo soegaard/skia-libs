@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
   <metadata>
     <id>SkiaSharp.NativeAssets.Linux</id>
-    <version>3.119.1</version>
+    <version>3.119.4</version>
     <title>SkiaSharp - Native Assets for Linux</title>
     <authors>Microsoft</authors>
     <requireLicenseAcceptance>true</requireLicenseAcceptance>
@@ -16,11 +16,13 @@ It provides a comprehensive 2D API that can be used across mobile, server and de
     <releaseNotes>Please visit https://go.microsoft.com/fwlink/?linkid=868517 to view the release notes.</releaseNotes>
     <copyright>© Microsoft Corporation. All rights reserved.</copyright>
     <tags>graphics cross-platform skiasharp skia ios android linux windows tvos macos tizen</tags>
-    <repository type="git" url="https://go.microsoft.com/fwlink/?linkid=868515" branch="release/3.119.1" commit="cc78b5933d23e6383db5d246e70db915770d55d6" />
+    <repository type="git" url="https://go.microsoft.com/fwlink/?linkid=868515" branch="release/3.119.4" commit="f568ac94dd768ef9a2f593537cfde2dd0d348ef5" />
     <dependencies>
       <group targetFramework=".NETFramework4.6.2" />
+      <group targetFramework=".NETFramework4.8" />
       <group targetFramework="net6.0" />
-      <group targetFramework="net8.0" />
+      <group targetFramework="net9.0" />
+      <group targetFramework="net10.0" />
       <group targetFramework=".NETStandard2.0" />
       <group targetFramework=".NETStandard2.1" />
     </dependencies>

@@ -10,18 +10,18 @@
     },
     "skia": {
       "archive_member": "runtimes/linux-arm64/native/libSkiaSharp.so",
-      "archive_sha256": "4d363a6f114f936ec964a79f8af6fe37f9347930064e5983472851bd9e068e67",
-      "asset_version": "3.119.1",
+      "archive_sha256": "fae0554059b1107ef7888e46c20bdfb548401ef7a7a6f7391ad4fadc7432d50a",
+      "asset_version": "3.119.4",
       "filename": "libSkiaSharp.so",
-      "sha256": "2f5b816cac5326efbb7b9a8b0204109787bf0db6ed85110dd8c28cf00b08ca79",
-      "size": 8424192
+      "sha256": "87d2d56c49a9b1d1da618dfa20994ee213f752f9ada04e085703115162997aef",
+      "size": 10848184
     }
   },
   "generation": 1,
   "local_experiment": false,
-  "lock_sha256": "75e894c61abd41369af6aeedb235e1fdb714ec2da73af0f8c1d6f474a29e3813",
+  "lock_sha256": "78b3ecbb85a5a44c017f0baa7e88e5f694753f16942745340f578ce4db7c9a34",
   "package": "skia-native-aarch64-linux-1",
-  "package_version": "1.0",
+  "package_version": "1.1",
   "redistribution_review": "approved",
   "schema": 1,
   "support_configuration": {
@@ -32,6 +32,10 @@
   },
   "support_dependencies": [
     {
+      "name": "draw-aarch64-linux-natipkg-3",
+      "platform": "\"aarch64-linux-natipkg\""
+    },
+    {
       "name": "draw-ttf-aarch64-linux-natipkg",
       "platform": "\"aarch64-linux-natipkg\""
     }
@@ -40,6 +44,6 @@
   "transformations": [],
   "upstream_versions": {
     "harfbuzz": "8.3.1.2",
-    "skia": "3.119.1"
+    "skia": "3.119.4"
   }
 }
