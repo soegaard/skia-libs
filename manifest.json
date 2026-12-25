@@ -19,7 +19,7 @@
   },
   "generation": 1,
   "local_experiment": false,
-  "lock_sha256": "78b3ecbb85a5a44c017f0baa7e88e5f694753f16942745340f578ce4db7c9a34",
+  "lock_sha256": "1e2107e30443602429a04a07bac21750d9c39e8b4f3508ee20a330bf9eca790c",
   "package": "skia-native-x86_64-macosx-1",
   "package_version": "1.0",
   "redistribution_review": "approved",
