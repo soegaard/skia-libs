@@ -8,8 +8,9 @@ Publication awaits the full manual release gate and separate authorization.
 This product includes DNG technology under license by Adobe Systems Incorporated.
 Portions of this software are copyright The FreeType Project (www.freetype.org). All rights reserved.
 Ordinary Linux requires the OS's fontconfig library and glibc >= 2.27.
-On natipkg, Skia's fontconfig library comes from the declared draw natipkg package, and
-the loader materializes `skia-fonts-1.conf.in` with font and cache paths in the
+On natipkg, Skia uses the Fontconfig library supplied by the Racket distribution.
+A minimal natipkg installation needs the native draw libraries for its Racket release.
+The loader materializes `skia-fonts-1.conf.in` with font and cache paths in the
 addon font cache, selecting it with FONTCONFIG_FILE unless that is already set.
 The libraries are installed directly in Racket's "lib" directory as `libSkiaSharp.so` and
 `libHarfBuzzSharp.so`, their upstream names. `manifest.json` records their
